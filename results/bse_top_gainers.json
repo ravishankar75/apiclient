@@ -1,0 +1,87 @@
+{
+  "exchange": "BSE",
+  "timestamp": "2026-01-15T10:20:48.222290",
+  "total_stocks_analyzed": 19,
+  "top_gainers": [
+    {
+      "symbol": "NTPC.BO",
+      "name": "NTPC Limited",
+      "current_price": 348.7,
+      "previous_close": 337.85,
+      "gain_amount": 10.85,
+      "gain_percent": 3.21
+    },
+    {
+      "symbol": "AXISBANK.BO",
+      "name": "Axis Bank Limited",
+      "current_price": 1299.55,
+      "previous_close": 1261.9,
+      "gain_amount": 37.65,
+      "gain_percent": 2.98
+    },
+    {
+      "symbol": "RELIANCE.BO",
+      "name": "Reliance Industries Limited",
+      "current_price": 1458.45,
+      "previous_close": 1451.5,
+      "gain_amount": 6.95,
+      "gain_percent": 0.48
+    },
+    {
+      "symbol": "INFY.BO",
+      "name": "Infosys Limited",
+      "current_price": 1599.05,
+      "previous_close": 1597.95,
+      "gain_amount": 1.1,
+      "gain_percent": 0.07
+    },
+    {
+      "symbol": "SBIN.BO",
+      "name": "State Bank of India",
+      "current_price": 1028.3,
+      "previous_close": 1028.45,
+      "gain_amount": -0.15,
+      "gain_percent": -0.01
+    },
+    {
+      "symbol": "BAJAJ-AUTO.BO",
+      "name": "Bajaj Auto Limited",
+      "current_price": 9551.9,
+      "previous_close": 9556.1,
+      "gain_amount": -4.2,
+      "gain_percent": -0.04
+    },
+    {
+      "symbol": "POWERGRID.BO",
+      "name": "Power Grid Corporation of India Limited",
+      "current_price": 258.0,
+      "previous_close": 258.75,
+      "gain_amount": -0.75,
+      "gain_percent": -0.29
+    },
+    {
+      "symbol": "BHARTIARTL.BO",
+      "name": "Bharti Airtel Limited",
+      "current_price": 2019.45,
+      "previous_close": 2026.5,
+      "gain_amount": -7.05,
+      "gain_percent": -0.35
+    },
+    {
+      "symbol": "BAJAJFINSV.BO",
+      "name": "Bajaj Finserv Ltd.",
+      "current_price": 2004.0,
+      "previous_close": 2011.45,
+      "gain_amount": -7.45,
+      "gain_percent": -0.37
+    },
+    {
+      "symbol": "M&M.BO",
+      "name": "Mahindra & Mahindra Limited",
+      "current_price": 3644.75,
+      "previous_close": 3658.2,
+      "gain_amount": -13.45,
+      "gain_percent": -0.37
+    }
+  ]
+}

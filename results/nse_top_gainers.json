@@ -1,0 +1,87 @@
+{
+  "exchange": "NSE",
+  "timestamp": "2026-01-15T10:20:15.558942",
+  "total_stocks_analyzed": 19,
+  "top_gainers": [
+    {
+      "symbol": "NTPC.NS",
+      "name": "NTPC Limited",
+      "current_price": 349.0,
+      "previous_close": 337.9,
+      "gain_amount": 11.1,
+      "gain_percent": 3.28
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "name": "Axis Bank Limited",
+      "current_price": 1299.0,
+      "previous_close": 1262.0,
+      "gain_amount": 37.0,
+      "gain_percent": 2.93
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys Limited",
+      "current_price": 1608.9,
+      "previous_close": 1599.0,
+      "gain_amount": 9.9,
+      "gain_percent": 0.62
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Limited",
+      "current_price": 1458.8,
+      "previous_close": 1452.8,
+      "gain_amount": 6.0,
+      "gain_percent": 0.41
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto Limited",
+      "current_price": 9570.0,
+      "previous_close": 9554.0,
+      "gain_amount": 16.0,
+      "gain_percent": 0.17
+    },
+    {
+      "symbol": "SBIN.NS",
+      "name": "State Bank of India",
+      "current_price": 1030.0,
+      "previous_close": 1028.45,
+      "gain_amount": 1.55,
+      "gain_percent": 0.15
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "name": "Power Grid Corporation of India Limited",
+      "current_price": 258.2,
+      "previous_close": 258.8,
+      "gain_amount": -0.6,
+      "gain_percent": -0.23
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "name": "Bharti Airtel Limited",
+      "current_price": 2021.0,
+      "previous_close": 2026.9,
+      "gain_amount": -5.9,
+      "gain_percent": -0.29
+    },
+    {
+      "symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Limited",
+      "current_price": 3646.5,
+      "previous_close": 3661.5,
+      "gain_amount": -15.0,
+      "gain_percent": -0.41
+    },
+    {
+      "symbol": "BAJAJFINSV.NS",
+      "name": "Bajaj Finserv Ltd.",
+      "current_price": 2002.6,
+      "previous_close": 2011.2,
+      "gain_amount": -8.6,
+      "gain_percent": -0.43
+    }
+  ]
+}

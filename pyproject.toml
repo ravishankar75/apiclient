@@ -1,0 +1,11 @@
+[project]
+name = "apiclient"
+version = "0.1.0"
+description = "Fetch top 10 gainers from India Nifty Index using Yahoo Finance API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+    "yfinance>=0.2.30",
+]
